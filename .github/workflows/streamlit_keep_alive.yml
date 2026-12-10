@@ -34,4 +34,4 @@ jobs:
         run: pip install streamlit-wakeup==0.2.2
 
       - name: App wach halten / aufwecken
-        run: streamlit-wakeup "https://ik-dashboard.streamlit.app"
+        run: streamlit-wakeup "https://ikdashboard.streamlit.app/"
